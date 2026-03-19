@@ -46,7 +46,7 @@ const teamData: TeamMember[] = [
     },
   },
   {
-    name: "Abhiram DJ",
+    name: "Abhiram NJ",
     role: "Content Lead",
     specialty: "Strategic Communications",
     image: "/team/AbhiramNJ.png",
@@ -94,7 +94,7 @@ const teamData: TeamMember[] = [
     },
   },
   {
-    name: "Rohit Thottumukkil",
+    name: "Rohit D",
     role: "Operations Lead",
     specialty: "Logistics & Planning",
     image: "/team/pic1.png",
